@@ -4,4 +4,18 @@ describe("Sumar", () => {
   it("deberia sumar dos numeros", () => {
     expect(sumar(3, 2)).toEqual(5);
   });
+
+  it.each([
+    [0, 5, 5],
+    [5, 0, 5],
+    [0, 0, 0],
+    [-3, -2, -5],
+    [5, -2, 3],
+    [-5, 2, -3],
+    [-5, 5, 0],
+    [0.5, 0.25, 0.75],
+    [Number.MAX_SAFE_INTEGER - 1, 1, Number.MAX_SAFE_INTEGER],
+  ])("deberia sumar %s y %s para obtener %s", (a, b, resultado) => {
+    expect(sumar(a, b)).toEqual(resultado);
+  });
 });
