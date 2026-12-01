@@ -40,4 +40,20 @@ describe("Sumar una lista de importes", () => {
   it("deberia sumar varios importes", () => {
     expect(sumarLista([10, 20, 5])).toEqual(35);
   });
+
+  it("deberia descontar importes negativos del total", () => {
+    expect(sumarLista([20, -5, 2])).toEqual(17);
+  });
+
+  it("deberia sumar las devoluciones", () => {
+    expect(sumarLista([-3, -2])).toEqual(-5);
+  });
+
+  it("deberia anular un importe con su devolucion", () => {
+    expect(sumarLista([10, -10])).toEqual(0);
+  });
+
+  it("deberia sumar importes decimales", () => {
+    expect(sumarLista([0.1, 0.2, 0.3])).toBeCloseTo(0.6);
+  });
 });
