@@ -1,4 +1,4 @@
-import sumar from "./sumador.js";
+import sumar, { sumarLista } from "./sumador.js";
 
 describe("Sumar", () => {
   it("deberia sumar dos numeros", () => {
@@ -25,5 +25,19 @@ describe("Sumar", () => {
     [0.1, -0.2, -0.1],
   ])("deberia sumar los decimales %s y %s", (a, b, resultado) => {
     expect(sumar(a, b)).toBeCloseTo(resultado);
+  });
+});
+
+describe("Sumar una lista de importes", () => {
+  it("deberia devolver cero para una lista vacia", () => {
+    expect(sumarLista([])).toEqual(0);
+  });
+
+  it("deberia conservar un unico importe", () => {
+    expect(sumarLista([7])).toEqual(7);
+  });
+
+  it("deberia sumar varios importes", () => {
+    expect(sumarLista([10, 20, 5])).toEqual(35);
   });
 });

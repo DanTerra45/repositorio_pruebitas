@@ -1,0 +1,2 @@
+{"eventId":"f391c66d-ebdb-4355-9083-5cfc31f19d4d","numPassedTests":13,"failedTests":3,"numTotalTests":16,"timestamp":1796137129969,"success":false,"coverage":100,"branch":"practica/sumas"}
+{"eventId":"43e3d401-184e-4eef-b339-078177fc4afd","numPassedTests":16,"failedTests":0,"numTotalTests":16,"timestamp":1796137145399,"success":true,"coverage":100,"branch":"practica/sumas"}
