@@ -1,0 +1,14 @@
+node_modules
+.cache
+dist
+.parcel-cache
+/coverage
+.DS_Store
+report.json
+./.husky/_
+.husky/.commit-state
+.env
+.env.*
+!.env.example
+/script/tdd-preview.json
+/script/tdd-preview.json.*.tmp

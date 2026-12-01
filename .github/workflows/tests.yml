@@ -1,0 +1,22 @@
+name: Pruebas
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  jest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Instalar dependencias
+        run: npm ci
+        env:
+          CYPRESS_INSTALL_BINARY: "0"
+      - name: Ejecutar pruebas
+        run: npx --no-install jest --runInBand --coverage

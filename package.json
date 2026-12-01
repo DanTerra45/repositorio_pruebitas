@@ -1,0 +1,42 @@
+{
+  "name": "parcel-jest-base",
+  "version": "1.0.0",
+  "description": "",
+  "default": "index.html",
+  "type": "module",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "node ./script/tddScript.js",
+    "cypress": "cypress open",
+    "cypress-run": "cypress run",
+    "lint": "eslint .",
+    "postinstall": "git init && npx husky",
+    "semantic-commits-on": "node semantic-commits.js enable",
+    "semantic-commits-off": "node semantic-commits.js disabled",
+    "tdd:export": "node ./script/tdd-history.js export",
+    "tdd:preview": "node ./script/tdd-history.js preview",
+    "tdd:sync": "node ./script/tdd-sync.js",
+    "tdd:recover": "node ./script/tdd-events.js recover",
+    "test:telemetry": "node --test test/*.test.mjs"
+  },
+  "author": "Israel Antezana R.",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@babel/preset-env": "^7.25.4",
+    "babel-jest": "^29.7.0",
+    "cross-spawn": "^7.0.3",
+    "cypress": "^13.13.3",
+    "eslint": "^9.10.0",
+    "husky": "^9.1.6",
+    "jest": "^29.7.0",
+    "parcel": "^2.12.0"
+  },
+  "dependencies": {
+    "parcel-jest-base": "file:"
+  },
+  "engines": {
+    "node": ">=20.12"
+  }
+}
