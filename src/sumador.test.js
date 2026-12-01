@@ -18,4 +18,12 @@ describe("Sumar", () => {
   ])("deberia sumar %s y %s para obtener %s", (a, b, resultado) => {
     expect(sumar(a, b)).toEqual(resultado);
   });
+
+  it.each([
+    [0.1, 0.2, 0.3],
+    [-0.1, -0.2, -0.3],
+    [0.1, -0.2, -0.1],
+  ])("deberia sumar los decimales %s y %s", (a, b, resultado) => {
+    expect(sumar(a, b)).toBeCloseTo(resultado);
+  });
 });
